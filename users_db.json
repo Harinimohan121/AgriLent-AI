@@ -1,0 +1,84 @@
+{
+  "farmer": {
+    "farmer1": {
+      "password_hash": "0c08f38d672c13ad312ea02aed1e304b751285ef0945c90495b066c7d32e733a",
+      "salt": "4f3e9d2486da45dbfd6b718a36e006db",
+      "created_at": 1772907740.5548759,
+      "name": "Ramesh Kumar",
+      "phone": "9876543210",
+      "state": "Uttar Pradesh",
+      "district": "Kanpur"
+    },
+    "farmer2": {
+      "password_hash": "0ea9510f22cb526f50793fe3fe5d5b2cce7547d2c2beb743cc06c0da10d8f87b",
+      "salt": "4b66e257ba517ecd15f1ae1bdef22023",
+      "created_at": 1772907740.5548759,
+      "name": "Suresh Yadav",
+      "phone": "9123456789",
+      "state": "Maharashtra",
+      "district": "Pune"
+    },
+    "demo": {
+      "password_hash": "ef3b5b608e754b4c122393297eacb466df313f211966cd48d220305a1e8eb611",
+      "salt": "7a65b7687ca204aeb546f179b87279f1",
+      "created_at": 1772907740.5548759,
+      "name": "Demo Farmer",
+      "phone": "9000000000",
+      "state": "Uttar Pradesh",
+      "district": "Kanpur"
+    },
+    "Harini": {
+      "password_hash": "430a95cf3cb769cbae1af1b40fd80b27c0ae011a161a83a8d490d11f0c336f85",
+      "salt": "2e16eddc138cbb73672907f058ae9710",
+      "created_at": 1772908037.3680787,
+      "name": "Harini Mohan",
+      "phone": "9876321343",
+      "state": "Tamil Nadu",
+      "district": "vellore"
+    },
+    "Dhuveatha": {
+      "password_hash": "509287ef46cca8de3c2f72b0b3686ac7935f74a1a55e679cd94dc412277d5e6f",
+      "salt": "b5ff78ed88e725ae5ece0cff70d5be39",
+      "created_at": 1772911092.210038,
+      "name": "Dhuveatha Rajagopal",
+      "phone": "6543217896",
+      "state": "Tamil Nadu",
+      "district": "chennai"
+    }
+  },
+  "lender": {
+    "lender1": {
+      "password_hash": "c734d96b276ae1f5845cab202d5865eda6a12139f85ee5018e38c035bf609380",
+      "salt": "92830f27f7f459fbb9082b210b9906af",
+      "created_at": 1772907740.5548759,
+      "name": "Priya Sharma",
+      "branch": "SBI Kanpur Main",
+      "designation": "Loan Officer"
+    },
+    "admin": {
+      "password_hash": "131b5467dbf51b39abdc806de975f2a971eec147a87b11db25dde0f45a1b5b84",
+      "salt": "8fff13d8e0c5e7aa656b3432c7ac02d0",
+      "created_at": 1772907740.5548759,
+      "name": "Rajesh Verma",
+      "branch": "SBI Regional Office",
+      "designation": "Branch Manager"
+    },
+    "demo": {
+      "password_hash": "5a4431ae5a394ef9e75cc0683d48ca39f48d179d55b31212aa74b389e369b982",
+      "salt": "94212f8c1c69f811c0ca519e2ad96441",
+      "created_at": 1772907740.5548759,
+      "name": "Demo Lender",
+      "branch": "AgriLend HQ",
+      "designation": "Loan Officer"
+    },
+    "Varshini": {
+      "password_hash": "9c1b510226a38a347bf85c366602ce8af1e923f54ffac722ed03d35c5b7d87bc",
+      "salt": "581cc47245a8a77cbb92eb5c379d64b6",
+      "created_at": 1772907973.9348996,
+      "name": "Varshini Ramesh",
+      "branch": "Samunnati",
+      "designation": "Credit Analyst"
+    }
+  },
+  "sessions": {}
+}

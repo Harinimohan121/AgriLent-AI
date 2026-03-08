@@ -1,0 +1,28 @@
+{
+  "AGRI-2026-39287": {
+    "id": "AGRI-2026-39287",
+    "status": "Under Review",
+    "submitted_at": "2026-03-08 00:02:19",
+    "date": "2026-03-08",
+    "farmer": "Harini Mohan",
+    "username": "Harini",
+    "phone": "9876321343",
+    "state": "Tamil Nadu",
+    "district": "Chennai",
+    "crop": "Groundnut",
+    "production": 1000.0,
+    "price": 2000,
+    "rainfall": 850,
+    "land": 4.0,
+    "amount": 200000,
+    "docs_verified": true,
+    "docs_count": 3,
+    "risk30": null,
+    "risk60": null,
+    "risk90": null,
+    "category": null,
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "lender_notes": null
+  }
+}
